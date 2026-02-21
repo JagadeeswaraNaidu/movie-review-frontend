@@ -1,0 +1,8 @@
+<svg width="400" height="240" viewBox="0 0 400 240" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="240" fill="#eef2ff" rx="12"/>
+  <g fill="#c7d2fe">
+    <rect x="24" y="24" width="120" height="80" rx="6"/>
+    <rect x="160" y="24" width="216" height="160" rx="6"/>
+  </g>
+  <text x="200" y="140" font-size="20" text-anchor="middle" fill="#4338ca" font-family="sans-serif">Sample Poster</text>
+</svg>

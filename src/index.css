@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom utilities and components */
+@layer components {
+  .btn {
+    @apply bg-indigo-600 text-white px-4 py-2 rounded-md hover:bg-indigo-700 transition;
+  }
+  .card {
+    @apply bg-white rounded-lg shadow-md p-4 transition transform hover:scale-105;
+  }
+}
+
+@layer utilities {
+  .float {
+    animation: float 3s ease-in-out infinite;
+  }
+}
+
+body {
+  @apply bg-gray-50 min-h-screen text-gray-800;
+}
+
+@layer components {
+  .page-bg-home {
+    background-image: linear-gradient(rgba(255,255,255,0.95), rgba(255,255,255,0.95)), url('/assets/hero-home.svg');
+    background-repeat: no-repeat;
+    background-position: right top;
+    background-size: 40%;
+  }
+  .page-bg-auth {
+    background-image: linear-gradient(rgba(255,255,255,0.95), rgba(255,255,255,0.95)), url('/assets/hero-auth.svg');
+    background-repeat: no-repeat;
+    background-position: right center;
+    background-size: 38%;
+  }
+  .page-bg-details {
+    background-image: linear-gradient(rgba(255,255,255,0.96), rgba(255,255,255,0.96)), url('/assets/hero-details.svg');
+    background-repeat: no-repeat;
+    background-position: left top;
+    background-size: 42%;
+  }
+  .page-bg-profile {
+    background-image: linear-gradient(rgba(255,255,255,0.96), rgba(255,255,255,0.96)), url('/assets/hero-profile.svg');
+    background-repeat: no-repeat;
+    background-position: center top;
+    background-size: 50%;
+  }
+}
